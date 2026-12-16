@@ -1,0 +1,85 @@
+{
+  "username": "EnzoFelyx",
+  "name": "ENZO",
+  "fullName": "Enzo Felix",
+  "role": "Engenheiro de Software · foco em IA",
+  "location": "São Paulo, Brasil",
+  "tagline": "de apps mobile para software com IA no centro",
+  "about": [
+    {
+      "message": "virando a chave: engenharia de software com foco em IA",
+      "date": "dez 2026"
+    },
+    {
+      "message": "montei meu fluxo de dev com agentes no Claude Code",
+      "date": "dez 2026"
+    },
+    {
+      "message": "estudando LLMs, agentes e como levar IA para produção",
+      "date": "2026"
+    },
+    {
+      "message": "construí apps React Native e Expo do zero ao deploy",
+      "date": "2024–2026"
+    },
+    {
+      "message": "me formei em Análise e Desenvolvimento de Sistemas",
+      "date": "2024"
+    },
+    {
+      "message": "nas horas vagas: olhando o céu à noite",
+      "date": "sempre"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "Claude Code",
+    "React Native",
+    "Expo",
+    "Supabase",
+    "SQLite",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "marketplace-app",
+      "link": "https://github.com/EnzoFelyx/marketplace-app",
+      "description": "Marketplace mobile completo: catálogo, carrinho, checkout e pedidos, com arquitetura MVVM.",
+      "language": "TypeScript",
+      "tags": [
+        "mvvm",
+        "react-query",
+        "onesignal"
+      ]
+    },
+    {
+      "name": "lexi-mobile-challenge",
+      "link": "https://github.com/EnzoFelyx/lexi-mobile-challenge",
+      "description": "Dicionário de inglês offline-first com 370 mil palavras. Desafio técnico da Coodesh.",
+      "language": "TypeScript",
+      "tags": [
+        "sqlite",
+        "supabase",
+        "jest"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/enzofelyx/"
+    },
+    {
+      "label": "E-mail",
+      "icon": "gmail",
+      "url": "mailto:enzofelyx@gmail.com"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/enzo_felyx/"
+    }
+  ]
+}

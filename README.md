@@ -1,30 +1,24 @@
-# EnzoFelyx
+<!-- Gerado por profile/render.mjs. Para mudar o conteúdo, edite profile/config.json e rode npm run render. -->
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="Enzo Felix: Engenheiro de Software · foco em IA, São Paulo, Brasil" src="profile/cards/header-dark.svg" width="100%"></picture>
+</p>
 
-- 👨‍💻 Enzo Felix dos Santos
-- 📌 Brazil - SP
-- 🌱 24y
-- 🔭 Love to watch the night sky
-- 🎓 Degree in Systems Analysis and Development
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="Sobre mim, em formato de git log" src="profile/cards/about-dark.svg" width="100%"></picture>
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=EnzoFelyx&theme=bear&background=000&border=30A3DC&dates=FFF)](https://git.io/streak-stats)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack: TypeScript, Node.js, Claude Code, React Native, Expo, Supabase, SQLite, Git" src="profile/cards/stack-dark.svg" width="100%"></picture>
+</p>
 
-## Conecte-se comigo
+<p align="center">
+<a href="https://github.com/EnzoFelyx/marketplace-app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="marketplace-app: Marketplace mobile completo: catálogo, carrinho, checkout e pedidos, com arquitetura MVVM." src="profile/cards/project-1-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/EnzoFelyx/lexi-mobile-challenge"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="lexi-mobile-challenge: Dicionário de inglês offline-first com 370 mil palavras. Desafio técnico da Coodesh." src="profile/cards/project-2-dark.svg" width="49%"></picture></a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=0E76A8)](https://www.github.com/EnzoFelyx/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFF?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/enzofelyx/)
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:enzofelyx@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-FFF?style=for-the-badge&logo=discord)](https://www.discord.com/in/enzu9641/)
-[![Instagram](https://img.shields.io/badge/Instagram-FFF?style=for-the-badge&logo=instagram)](https://www.instagram.com/enzo_felyx/)
-
-## Habilidades
-
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
-![React Native](https://img.shields.io/badge/React-Native-000?style=for-the-badge&logo=React-Native)
-
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EnzoFelyx&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
-
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=EnzoFelyx&layout=compact&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
+<p align="center">
+<a href="https://www.linkedin.com/in/enzofelyx/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img alt="LinkedIn" src="profile/cards/link-linkedin-dark.svg" width="32%"></picture></a>
+<a href="mailto:enzofelyx@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-gmail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-gmail-light.svg"><img alt="E-mail" src="profile/cards/link-gmail-dark.svg" width="32%"></picture></a>
+<a href="https://www.instagram.com/enzo_felyx/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img alt="Instagram" src="profile/cards/link-instagram-dark.svg" width="32%"></picture></a>
+</p>
 
