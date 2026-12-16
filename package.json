@@ -1,0 +1,23 @@
+{
+  "name": "enzofelyx",
+  "version": "1.0.0",
+  "description": "README do perfil do GitHub",
+  "scripts": {
+    "render": "node profile/render.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enzofelyx/enzofelyx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/enzofelyx/enzofelyx/issues"
+  },
+  "homepage": "https://github.com/enzofelyx/enzofelyx#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "private": true,
+  "type": "module"
+}
