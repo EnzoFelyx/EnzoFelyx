@@ -67,6 +67,11 @@
   ],
   "links": [
     {
+      "label": "Portfólio",
+      "icon": "portfolio",
+      "url": "https://enzofelyx-dev.vercel.app"
+    },
+    {
       "label": "LinkedIn",
       "icon": "linkedin",
       "url": "https://www.linkedin.com/in/enzofelyx/"

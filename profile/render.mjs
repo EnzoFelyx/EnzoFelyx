@@ -328,6 +328,7 @@ const ICONS = {
 const LINE_ICONS = {
   Reanimated: '<path d="M3 17c3-8 5-8 7-4s4 4 7-4" /><circle cx="19" cy="7" r="2"/>',
   Zustand: '<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8 9h8l-8 6h8"/>',
+  portfolio: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/>',
 };
 
@@ -447,8 +448,15 @@ const pic = (name, alt, width, href) => {
 };
 
 const projectPics = config.projects.map((pr, i) => pic(`project-${i + 1}`, `${pr.name}: ${pr.description}`, '49%', pr.link));
-const projectRows = [];
-for (let i = 0; i < projectPics.length; i += 2) projectRows.push(projectPics.slice(i, i + 2).join('\n'));
+
+const linkPics = config.links.map((l) => pic(`link-${l.icon}`, l.label, '49%', l.url));
+
+// Dois cards por linha, cada linha no seu parágrafo.
+const inPairs = (pics) => {
+  const rows = [];
+  for (let i = 0; i < pics.length; i += 2) rows.push(pics.slice(i, i + 2).join('\n'));
+  return rows.join('\n</p>\n<p align="center">\n');
+};
 
 const readme = `<!-- Gerado por profile/render.mjs. Para mudar o conteúdo, edite profile/config.json e rode npm run render. -->
 <p align="center">
@@ -464,11 +472,11 @@ ${pic('stack', `Stack: ${config.stack.join(', ')}`, '100%')}
 </p>
 
 <p align="center">
-${projectRows.join('\n</p>\n<p align="center">\n')}
+${inPairs(projectPics)}
 </p>
 
 <p align="center">
-${config.links.map((l) => pic(`link-${l.icon}`, l.label, '32%', l.url)).join('\n')}
+${inPairs(linkPics)}
 </p>
 
 `;
