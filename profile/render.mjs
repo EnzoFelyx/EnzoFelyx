@@ -384,7 +384,7 @@ function wrap(text, max) {
   return out;
 }
 
-const LANG_COLORS = { TypeScript: '#3178c6', JavaScript: '#f1e05a', Kotlin: '#A97BFF', Swift: '#F05138' };
+const LANG_COLORS = { TypeScript: '#3178c6', JavaScript: '#f1e05a', Kotlin: '#A97BFF', Swift: '#F05138', Python: '#3572A5' };
 
 async function project(c, pr, i) {
   const card = new Card(`project-${i + 1}`, 630, 210, c);
@@ -464,15 +464,15 @@ ${pic('header', `${config.fullName}: ${config.role}, ${config.location}`, '100%'
 </p>
 
 <p align="center">
+${inPairs(projectPics)}
+</p>
+
+<p align="center">
 ${pic('about', 'Sobre mim, em formato de git log', '100%')}
 </p>
 
 <p align="center">
 ${pic('stack', `Stack: ${config.stack.join(', ')}`, '100%')}
-</p>
-
-<p align="center">
-${inPairs(projectPics)}
 </p>
 
 <p align="center">
