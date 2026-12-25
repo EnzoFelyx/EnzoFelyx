@@ -4,16 +4,16 @@
 </p>
 
 <p align="center">
+<a href="https://enzofelyx-dev.vercel.app/apps/superorion"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="SuperOrion: Orquestrador de agentes de IA para desenvolvimento de software. Nada vira commit sem a minha aprovação." src="profile/cards/project-1-dark.svg" width="49%"></picture></a>
+<a href="https://enzofelyx-dev.vercel.app/apps/orion-match"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="Orion Match: Compara uma vaga com o meu portfólio e mostra a prova de cada requisito. Dá para testar no site." src="profile/cards/project-2-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="Sobre mim, em formato de git log" src="profile/cards/about-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack: TypeScript, Node.js, Claude Code, React Native, Expo, Supabase, SQLite, Git" src="profile/cards/stack-dark.svg" width="100%"></picture>
-</p>
-
-<p align="center">
-<a href="https://github.com/EnzoFelyx/marketplace-app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="marketplace-app: Marketplace mobile completo: catálogo, carrinho, checkout e pedidos, com arquitetura MVVM." src="profile/cards/project-1-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/EnzoFelyx/lexi-mobile-challenge"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="lexi-mobile-challenge: Dicionário de inglês offline-first com 370 mil palavras. Desafio técnico da Coodesh." src="profile/cards/project-2-dark.svg" width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack: TypeScript, Python, Node.js, Claude Code, React Native, Expo, Supabase, Git" src="profile/cards/stack-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">

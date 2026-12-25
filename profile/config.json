@@ -33,35 +33,36 @@
   ],
   "stack": [
     "TypeScript",
+    "Python",
     "Node.js",
     "Claude Code",
     "React Native",
     "Expo",
     "Supabase",
-    "SQLite",
     "Git"
   ],
   "projects": [
     {
-      "name": "marketplace-app",
-      "link": "https://github.com/EnzoFelyx/marketplace-app",
-      "description": "Marketplace mobile completo: catálogo, carrinho, checkout e pedidos, com arquitetura MVVM.",
+      "name": "SuperOrion",
+      "link": "https://enzofelyx-dev.vercel.app/apps/superorion",
+      "description": "Orquestrador de agentes de IA para desenvolvimento de software. Nada vira commit sem a minha aprovação.",
       "language": "TypeScript",
+      "badge": "código privado",
       "tags": [
-        "mvvm",
-        "react-query",
-        "onesignal"
+        "agentes",
+        "claude-code",
+        "sandbox"
       ]
     },
     {
-      "name": "lexi-mobile-challenge",
-      "link": "https://github.com/EnzoFelyx/lexi-mobile-challenge",
-      "description": "Dicionário de inglês offline-first com 370 mil palavras. Desafio técnico da Coodesh.",
-      "language": "TypeScript",
+      "name": "Orion Match",
+      "link": "https://enzofelyx-dev.vercel.app/apps/orion-match",
+      "description": "Compara uma vaga com o meu portfólio e mostra a prova de cada requisito. Dá para testar no site.",
+      "language": "Python",
       "tags": [
-        "sqlite",
-        "supabase",
-        "jest"
+        "fastapi",
+        "gemini",
+        "pydantic"
       ]
     }
   ],
