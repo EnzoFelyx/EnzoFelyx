@@ -22,6 +22,6 @@
 </p>
 <p align="center">
 <a href="mailto:enzofelyx@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-gmail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-gmail-light.svg"><img alt="E-mail" src="profile/cards/link-gmail-dark.svg" width="49%"></picture></a>
-<a href="https://www.instagram.com/enzo_felyx/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img alt="Instagram" src="profile/cards/link-instagram-dark.svg" width="49%"></picture></a>
+<a href="https://www.instagram.com/enzou_felix/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img alt="Instagram" src="profile/cards/link-instagram-dark.svg" width="49%"></picture></a>
 </p>
 
